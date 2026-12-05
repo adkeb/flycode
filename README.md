@@ -1,4 +1,10 @@
 # FlyCode V2
+> **English Overview**  
+> **FlyCode V2** is an MCP-first local tool bridge connecting web LLM interfaces (`qwen`, `deepseek`, `gemini`) to local filesystem and shell workflows with human-in-the-loop safety controls.  
+> - **Architecture**: Electron desktop control plane (`packages/desktop-app`, React + Vite + Mantine) + Streamable HTTP MCP server (`packages/local-service`) + Chrome/Edge extension (`packages/extension`) + shared protocol types (`packages/shared-types`).  
+> - **Capabilities**: Standard MCP (`initialize`, `tools/list`, `tools/call`) exposing `fs.*`, `process.run`, and `shell.exec` with per-site keys, policy enforcement, an in-app approval queue (`PENDING_CONFIRMATION`) for high-risk actions, and 30-day JSONL audit logs.
+
+---
 
 FlyCode V2 是一个“桌面应用主导 + 浏览器扩展协同”的本地文件桥接系统：
 
